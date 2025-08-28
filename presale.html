@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>THAM Presale — Stage Pricing & Leaderboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="THAM Presale — stage pricing, referral leaderboard, buyers wall, secret giveaway key. BNB workaround for restricted countries." />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body data-lang="en">
+  <header class="subhero">
+    <nav class="topnav">
+      <a class="brand" href="index.html">🐹 THAM</a>
+      <div class="links">
+        <a href="presale.html" data-i18n="nav_presale">Presale</a>
+        <a href="faq.html" data-i18n="nav_faq">FAQ</a>
+        <a href="official.html" data-i18n="nav_official">Official</a>
+      </div>
+      <div class="lang-switch">
+        <button class="lang" data-lang="en">EN</button>
+        <button class="lang" data-lang="hu">HU</button>
+      </div>
+    </nav>
+    <h1 data-i18n="presale_title">THAM Presale</h1>
+    <div id="countdown" class="countdown">…</div>
+    <a href="#" onclick="comingSoon()" class="btn btn-primary" data-i18n="cta_join">Join Presale</a>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 data-i18n="work_title">Can’t buy BNB? Here’s how!</h2>
+      <ol class="steps">
+        <li data-i18n="work_1">Buy USDT/ETH/BTC (PayPal, Stripe, Binance Lite / Transak / Ramp / Simplex)</li>
+        <li data-i18n="work_2">Send to your wallet (MetaMask / TrustWallet)</li>
+        <li data-i18n="work_3">Swap to BNB (PancakeSwap)</li>
+        <li data-i18n="work_4">Join Presale → Buy THAM 🚀</li>
+      </ol>
+      <p class="small"><a href="faq.html" data-i18n="work_more">Read the full FAQ / AI guide</a></p>
+    </section>
+
+    <section class="card">
+      <h2>📈 Referral Leaderboard</h2>
+      <p class="small">Live integration coming — demo below (local only).</p>
+      <div id="leaderboard" class="table-like"></div>
+    </section>
+
+    <section class="card">
+      <h2>🏆 Top Buyer Wall of Fame</h2>
+      <p class="small">Live on-chain reading coming — demo below.</p>
+      <div id="buyers" class="table-like"></div>
+    </section>
+
+    <section class="card">
+      <h2>🔑 Secret Giveaway Key</h2>
+      <p class="small">Enter the launch-day code to claim a tiny reward (demo).</p>
+      <div class="secret-box">
+        <input id="secretInput" placeholder="enter code e.g. hammy2025" />
+        <button class="btn" onclick="checkSecret()">Submit</button>
+        <div id="secretResult"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+  </footer>
+</body>
+</html>
